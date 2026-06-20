@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: tomato-reader-api
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install && npx playwright install chromium --with-deps
+    startCommand: node src/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NEON_DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_REFRESH_SECRET
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000

@@ -1,0 +1,26 @@
+{
+  "name": "tomato-reader-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "migrate": "node src/migrate.js",
+    "query-users": "node scripts/query_users.js",
+    "import-local": "node scripts/import_local.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "bcrypt": "^5.1.1",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "google-auth-library": "^9.15.1",
+    "jsonwebtoken": "^9.0.2",
+    "playwright": "^1.47.2",
+    "jszip": "^3.10.1",
+    "pg": "^8.13.1"
+  }
+}
